@@ -1,0 +1,14 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+db.sqlite3
+
+# Environment secrets — never commit these
+backend/.env
+
+# React build
+frontend/node_modules/
+frontend/build/
